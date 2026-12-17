@@ -1,0 +1,31 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dSYM/
+*.ilk
+*.pdb
+*.exp
+
+# 开发环境和编辑器
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
+Dev-Cpp/
+*.dev
+
+# 运行时生成的数据文件（程序自己生成，不入库）
+data/*.dat
+data/*.bin
+data/*.csv
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
